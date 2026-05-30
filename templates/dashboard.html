@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+    <title>Agri Assist Dashboard</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/dashboard.css') }}">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <div class="navbar">
+        <h2>🌾 Agri Assist</h2>
+
+        <a href="/logout" class="logout-btn">
+            Logout
+        </a>
+    </div>
+
+    <!-- Welcome Section -->
+    <div class="welcome">
+
+        <h1>Welcome {{ user }}</h1>
+
+        <p>
+            Smart Agriculture Management System
+        </p>
+
+    </div>
+
+    <!-- Dashboard Cards -->
+    <div class="cards">
+
+        <!-- Weather -->
+        <div class="card">
+
+            <h3>☁ Weather Updates</h3>
+
+            <p>
+                Check live weather updates and rainfall prediction.
+            </p>
+
+            <a href="/weather">
+                Open
+            </a>
+
+        </div>
+
+        <!-- Crop -->
+        <div class="card">
+
+            <h3>🌱 Crop Management</h3>
+
+            <p>
+                Manage crops and farming activities.
+            </p>
+
+            <a href="/crops">
+                Open
+            </a>
+
+        </div>
+
+        <!-- Fertilizer -->
+        <div class="card">
+
+            <h3>🧪 Fertilizer Guide</h3>
+
+            <p>
+                Get fertilizer suggestions for better crop growth.
+            </p>
+
+            <a href="/fertilizer">
+                Open
+            </a>
+
+        </div>
+
+        <!-- Market -->
+        <div class="card">
+
+            <h3>📈 Market Prices</h3>
+
+            <p>
+                View latest crop market prices.
+            </p>
+
+            <a href="/market">
+                Open
+            </a>
+
+        </div>
+
+    </div>
+
+</body>
+</html>

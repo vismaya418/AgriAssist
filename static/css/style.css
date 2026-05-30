@@ -1,0 +1,58 @@
+body{
+    margin:0;
+    padding:0;
+    font-family: Arial, sans-serif;
+
+    background: linear-gradient(
+        rgba(0,0,0,0.5),
+        rgba(0,0,0,0.5)
+    ),
+    url('/static/images/farm.jpeg');
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 100vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+/* Glass Effect Card */
+.container{
+    background: rgba(255,255,255,0.2);
+    padding:40px;
+    border-radius:20px;
+    backdrop-filter: blur(10px);
+    box-shadow:0 8px 32px rgba(0,0,0,0.3);
+
+    width:350px;
+    text-align:center;
+    color:white;
+}
+
+/* Inputs */
+input{
+    width:100%;
+    padding:12px;
+    margin:10px 0;
+    border:none;
+    border-radius:10px;
+}
+
+/* Button */
+button{
+    background:#28a745;
+    color:white;
+    border:none;
+    padding:12px 20px;
+    border-radius:10px;
+    cursor:pointer;
+    width:100%;
+    font-size:16px;
+}
+
+button:hover{
+    background:#218838;
+}

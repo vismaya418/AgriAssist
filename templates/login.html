@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Login</title>
+
+    <link rel="stylesheet"
+    href="{{ url_for('static',
+    filename='css/style.css') }}">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>Agri Assist</h1>
+
+    <h2>Farmer Login</h2>
+
+    <form method="POST">
+
+        <input type="email"
+        name="email"
+        placeholder="Enter Email">
+
+        <input type="password"
+        name="password"
+        placeholder="Enter Password">
+
+        <button type="submit">
+            Login
+        </button>
+
+    </form>
+
+</div>
+
+</body>
+</html>
